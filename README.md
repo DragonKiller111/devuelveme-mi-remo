@@ -31,5 +31,3 @@ La partida se guarda en el navegador, así que cada sitio y cada aparato tienen 
 2. En **Amigos → Mar privado** escriben la misma clave y tocan **Entrar**.
 
 Se ven los barcos de los demás y lo que pescan, ganan más monedas y pueden ayudarse contra los jefes. Cada quien conserva su propia partida.
-
-Los navegadores se conectan directamente entre sí con [Trystero](https://github.com/dmotz/trystero). Quienes comparten una clave podrían ver la dirección IP de los demás, así que usen una difícil de adivinar y compártanla solo con gente de confianza. Sin clave, el juego no se conecta con nadie. Algunas redes, como las de escuelas, bloquean este tipo de conexión.
